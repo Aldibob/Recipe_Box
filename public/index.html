@@ -1,21 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NodeJS</title>
-    <style>
-        body {
-            color: white;
-            background-color: black;
-            text-align: center;
-            padding-top: 100px;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipes Book</title>
+  <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-    <h1>Hello Node JS!</h1>
-    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Pariatur voluptatem, doloribus veniam accusantium non error sed tempore impedit nobis itaque quos aspernatur quam qui magni odit saepe enim repellendus deleniti!</p>
-    <a href="/about">About us</a>
+  <div class="container">
+    <h1>Recipes Collection</h1>
+
+    <!-- Секция добавления нового рецепта (POST /api/recipes) -->
+    <section class="card form-section">
+      <h2>Add New Recipe</h2>
+      <form id="recipe-form">
+        <div class="form-row">
+          <input type="text" id="title" placeholder="Recipe title (e.g. Caesar Salad)" required>
+          <input type="text" id="category" placeholder="Category (e.g. Salads)" required>
+          <input type="number" id="prepTimeMinutes" placeholder="Prep time (min)" min="1" required>
+        </div>
+        <div class="form-row">
+          <input type="text" id="ingredients" placeholder="Ingredients separated by comma (e.g. lettuce, chicken, parmesan)" required>
+          <button type="submit">Add Recipe</button>
+        </div>
+      </form>
+      <p id="error-message" class="error hidden"></p>
+    </section>
+
+    <!-- Секция фильтрации (GET /api/recipes?category=...) -->
+    <section class="filter-section">
+      <label for="category-filter">Filter by category:</label>
+      <select id="category-filter">
+        <option value="">All Categories</option>
+        <option value="Pasta">Pasta</option>
+        <option value="Salads">Salads</option>
+        <option value="Soups">Soups</option>
+        <option value="Breakfast">Breakfast</option>
+        <option value="Main Course">Main Course</option>
+        <option value="Fish & Seafood">Fish & Seafood</option>
+      </select>
+    </section>
+
+    <!-- Секция отображения рецептов -->
+    <section id="recipes-list" class="recipes-grid"></section>
+  </div>
+
+  <script src="/app.js"></script>
 </body>
 </html>

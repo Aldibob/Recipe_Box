@@ -1,0 +1,16 @@
+[2026-12-13T17:36:14.680Z] GET / 200 16ms
+[2026-12-13T17:36:18.224Z] GET /about 404 1ms
+[2026-12-13T17:36:29.831Z] GET /abou 404 1ms
+[2026-12-13T17:36:38.346Z] GET / 200 5ms
+[2026-12-13T17:37:08.951Z] GET / 200 9ms
+[2026-12-13T17:39:26.403Z] GET / 200 13ms
+[2026-12-13T17:39:26.429Z] GET /style.css 200 4ms
+[2026-12-13T17:39:26.436Z] GET /app.js 200 10ms
+[2026-12-13T17:39:26.485Z] GET /api/recipes 200 3ms
+[2026-12-13T17:40:02.542Z] GET /api/recipes?category=Pasta 200 3ms
+[2026-12-13T17:40:03.643Z] GET /api/recipes?category=Salads 200 2ms
+[2026-12-13T17:40:04.882Z] GET /api/recipes?category=Soups 200 3ms
+[2026-12-13T17:40:07.571Z] GET /api/recipes?category=Breakfast 200 3ms
+[2026-12-13T17:40:10.202Z] GET /api/recipes?category=Main%20Course 200 3ms
+[2026-12-13T17:40:14.622Z] GET /api/recipes?category=Fish%20%26%20Seafood 200 4ms
+[2026-12-13T17:40:18.401Z] GET /api/recipes 200 2ms

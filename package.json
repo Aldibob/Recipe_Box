@@ -5,8 +5,8 @@
   "license": "ISC",
   "author": "ALDI",
   "type": "commonjs",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node server.js"
   }
 }

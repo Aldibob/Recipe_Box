@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Classic Carbonara",
+    "category": "Pasta",
+    "prepTimeMinutes": 20,
+    "ingredients": ["spaghetti", "guanciale", "egg yolks", "pecorino romano", "black pepper"]
+  },
+  {
+    "id": 2,
+    "title": "Greek Salad",
+    "category": "Salads",
+    "prepTimeMinutes": 15,
+    "ingredients": ["tomatoes", "cucumbers", "red onion", "feta cheese", "olives", "olive oil"]
+  },
+  {
+    "id": 3,
+    "title": "Beef Borscht",
+    "category": "Soups",
+    "prepTimeMinutes": 90,
+    "ingredients": ["beef", "beetroot", "cabbage", "potatoes", "carrots", "tomato paste"]
+  },
+  {
+    "id": 4,
+    "title": "Cottage Cheese Pancakes (Syrniki)",
+    "category": "Breakfast",
+    "prepTimeMinutes": 25,
+    "ingredients": ["cottage cheese", "egg", "flour", "sugar", "vanillin"]
+  },
+  {
+    "id": 5,
+    "title": "Chicken Curry with Rice",
+    "category": "Main Course",
+    "prepTimeMinutes": 40,
+    "ingredients": ["chicken breast", "coconut milk", "curry paste", "basmati rice", "ginger"]
+  },
+  {
+    "id": 6,
+    "title": "Tomato Shakshuka",
+    "category": "Breakfast",
+    "prepTimeMinutes": 20,
+    "ingredients": ["eggs", "canned tomatoes", "bell pepper", "garlic", "cumin"]
+  },
+  {
+    "id": 7,
+    "title": "Grilled Salmon with Asparagus",
+    "category": "Fish & Seafood",
+    "prepTimeMinutes": 25,
+    "ingredients": ["salmon fillet", "asparagus", "lemon", "olive oil", "sea salt"]
+  },
+  {
+    "id": 8,
+    "title": "Creamy Pumpkin Soup",
+    "category": "Soups",
+    "prepTimeMinutes": 35,
+    "ingredients": ["pumpkin", "heavy cream", "onion", "pumpkin seeds", "nutmeg"]
+  }
+]

@@ -1,6 +1,5 @@
-const fs = require('fs')
 
-const http = require('http')
+const http = require('node:http')
 
 /*
 let res = fs.readFile('some.txt', 'utf-8', (err, data) => {
@@ -21,13 +20,15 @@ fs.unlink('./text-files/some.txt', () => {
 
 let server = http.createServer((req, res) => {
     res.writeHead(200, {'Content-Type': 'text/html; charset=utf-8'})
-    
+    res.end('Hello NODE JS!')
+    /*
     if(req.url == '/')
-        fs.createReadStream('./templates/index.html').pipe(res)
+        fs.createReadStream('./public/index.html').pipe(res)
     else if(req.url == '/about')
-        fs.createReadStream('./templates/about.html').pipe(res)
+        fs.createReadStream('./public/about.html').pipe(res)
     else 
-        fs.createReadStream('./templates/error.html').pipe(res)
+        fs.createReadStream('./public/error.html').pipe(res)
+    */
 })
 
 const PORT = 3000

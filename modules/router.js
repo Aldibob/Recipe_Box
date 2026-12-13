@@ -1,6 +1,6 @@
 const fs = require('node:fs').promises;
 const path = require('node:path');
-const {getAllRecipes, getByID, AddRecipe} = require('./recipe_storage');
+const {getAllRecipes, getById, addRecipe} = require('./recipe_storage');
 const publicDir = path.join(__dirname, '..', 'public');
 
 function sendJson(res, statusCode, data, extraHeaders = {}) {

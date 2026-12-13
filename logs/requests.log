@@ -14,3 +14,13 @@
 [2026-12-13T17:40:10.202Z] GET /api/recipes?category=Main%20Course 200 3ms
 [2026-12-13T17:40:14.622Z] GET /api/recipes?category=Fish%20%26%20Seafood 200 4ms
 [2026-12-13T17:40:18.401Z] GET /api/recipes 200 2ms
+[2026-12-13T17:54:01.197Z] POST /api/recipes 400 6ms
+[2026-12-13T17:54:38.017Z] POST /api/recipes 400 2ms
+[2026-12-13T17:55:10.056Z] POST /api/recipes/999 405 1ms
+[2026-12-13T17:56:07.958Z] GET /api/recipes/999 500 6ms
+[2026-12-13T17:56:38.933Z] GET /api/recipes/999 500 1ms
+[2026-12-13T17:56:40.072Z] GET /api/recipes/999 500 1ms
+[2026-12-13T17:57:15.929Z] DELETE /api/recipes 405 1ms
+[2026-12-13T17:58:30.544Z] GET /api/unknown 404 1ms
+[2026-12-13T17:59:59.263Z] GET /api/recipes/999 500 1ms
+[2026-12-13T18:02:14.901Z] GET /api/recipes/999 500 2ms
